@@ -18,17 +18,17 @@ DATASET:
   The dataset contains detailed level listing information of San Francisco Airbnb properties . Each row represents a Individual Airbnb listing and contains information such as host name , host id , host URL , price , reviews , ratings , super host , neighborhood , availability etc. . The dataset was used to analyze pricing patterns, host behavior , listing availability , and other business-related patterns within the San Francisco Airbnb market.
 
   Data scope :
-  Listings: 7,332
-  Location: San Francisco
-  Unit of analysis: Individual Airbnb listing
-  Dataset used: listings.csv
-  Analysis: Listing-level only
-  Excluded: Calendar, reviews, and separate neighborhood datasets
+  1. Listings: 7,332
+  2. Location: San Francisco
+  3. Unit of analysis: Individual Airbnb listing
+  4. Dataset used: listings.csv
+  5. Analysis: Listing-level only
+  6. Excluded: Calendar, reviews, and separate neighborhood datasets
 
 TOOLS :
-Pandas 
-Matplotlib 
-Jupyter Notebook
+1. Pandas 
+2. Matplotlib 
+3. Jupyter Notebook
 
 PROJECT WORKFLOW :
 1. Data Exploration
